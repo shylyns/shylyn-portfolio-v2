@@ -1,0 +1,91 @@
+:root {
+  --red: #a13630;
+}
+
+body {
+  background-color: var(--red);
+  color: #fff;
+  font-family: "Afacad", sans-serif;
+}
+
+.site-header,
+.site-footer {
+  background-color: #000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--red);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.navbar-dark .navbar-brand:hover,
+.navbar-dark .navbar-brand:focus {
+  color: #fff;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: #fff;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link:focus-visible {
+  text-decoration: underline;
+}
+
+.page-title {
+  color: #fff;
+  font-size: clamp(1.6rem, 4vw, 3.25rem);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.intro {
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+}
+
+.section-title {
+  color: #fff;
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+  font-weight: 700;
+}
+
+.photo-link {
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.photo-link img {
+  transition: transform 0.3s ease;
+}
+
+.photo-link:hover img,
+.photo-link:focus-visible img {
+  transform: scale(1.05);
+}
+
+.photo-link:active img {
+  transform: scale(0.98);
+}
+
+.photo-link:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-link img {
+    transition: none;
+  }
+}
+
+.site-footer {
+  margin-top: 6rem !important;
+}
